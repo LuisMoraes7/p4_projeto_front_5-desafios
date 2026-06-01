@@ -1,0 +1,16 @@
+{
+  "produtos": [
+    { "id": 1, "nome": "Camisa Polo",    "preco": 59.90  },
+    { "id": 2, "nome": "Notebook Dell",  "preco": 3500.00 },
+    { "id": 3, "nome": "Caneca UNIESP",  "preco": 29.90  },
+    { "id": 4, "nome": "Mochila Escolar","preco": 149.00 }
+  ],
+  "tarefas": [
+    {
+        "titulo": "Estudar React",
+        "descricao": "Fazer os 5 desafios",
+        "id": 1
+    }
+  ],
+  "recados": []
+}
